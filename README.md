@@ -10,6 +10,7 @@ Computer Science graduate, Warsaw University of Technology. Commercial engineeri
 
 | Project | Focus |
 | --- | --- |
+| **[Retail Orders Lakehouse](https://github.com/e1washere/retail-orders-lakehouse)** | Incremental CDC, PySpark, Delta Lake, data quality, Azure Databricks bundle |
 | [Weather data engineering pipeline](https://github.com/e1washere/weather-spark-pipeline) | PySpark ETL, data quality, partitioned Parquet, Spark SQL |
 | [Retrieval-augmented generation service](https://github.com/e1washere/production-rag-service) | FastAPI, FAISS, document retrieval, LLM integrations |
 | [PolComply](https://github.com/e1washere/polcomply) | XML schema validation, CSV mapping, API integration |
