@@ -1,16 +1,24 @@
-## Hi there 👋
+# Ivan Stankevich
 
-<!--
-**e1washere/e1washere** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data & AI Engineer · Warsaw, Poland**
 
-Here are some ideas to get you started:
+I build data pipelines, analytics workflows and AI applications with a focus on reproducibility, data quality and practical business outcomes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer Science graduate, Warsaw University of Technology. Commercial engineering experience with Azure, Databricks, Python, SQL, PySpark and applied AI.
+
+## Selected work
+
+| Project | Focus |
+| --- | --- |
+| [Weather data engineering pipeline](https://github.com/e1washere/weather-spark-pipeline) | PySpark ETL, data quality, partitioned Parquet, Spark SQL |
+| [Retrieval-augmented generation service](https://github.com/e1washere/production-rag-service) | FastAPI, FAISS, document retrieval, LLM integrations |
+| [PolComply](https://github.com/e1washere/polcomply) | XML schema validation, CSV mapping, API integration |
+| [Facial expression recognition](https://github.com/e1washere/emotion-recognition-app) | Computer vision research, TensorFlow, PyTorch, FastAPI |
+
+The public projects are independent engineering and research examples, not employer code or claims of production deployment.
+
+## Core toolkit
+
+Python · SQL · PySpark · Azure · Databricks · Delta Lake · FastAPI · Git · CI/CD
+
+Open to remote Data Engineering and applied AI opportunities, including focused B2B projects.
